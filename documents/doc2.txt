@@ -1,0 +1,8 @@
+Data structures are ways of organizing and storing data in a computer.
+Common data structures include arrays, linked lists, stacks, queues, and trees.
+A binary search tree allows fast insertion, deletion, and search operations.
+Hashing is a technique used to map data to fixed-size values for quick lookup.
+Graphs are used to represent networks and relationships between objects.
+Sorting algorithms like quicksort and mergesort help arrange data efficiently.
+Binary search is an efficient algorithm to find an element in a sorted array.
+Trie is a tree-like data structure used for storing strings and prefix searching.

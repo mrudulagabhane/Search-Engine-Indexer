@@ -1,0 +1,8 @@
+Machine learning is a subset of artificial intelligence that enables computers to learn from data.
+Supervised learning uses labeled training data to train machine learning models.
+Python is the most popular programming language for machine learning projects.
+Neural networks are inspired by the human brain and are used in deep learning.
+Natural language processing allows machines to understand and generate human language.
+Search engines use machine learning to rank and retrieve relevant documents.
+Data preprocessing is an important step before training any machine learning model.
+Algorithms like decision trees and random forests are used for classification tasks.

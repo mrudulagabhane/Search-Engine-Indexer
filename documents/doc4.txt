@@ -1,0 +1,8 @@
+Web development involves building websites and web applications for the internet.
+HTML is the standard markup language used to create web pages and structure content.
+CSS is used to style and visually format web pages with colors, fonts, and layouts.
+JavaScript is the programming language of the web used for interactive features.
+Python frameworks like Django and Flask are popular for backend web development.
+A search engine crawls and indexes web pages to provide relevant search results.
+Databases like MySQL and MongoDB are used to store and retrieve web application data.
+Responsive design ensures websites work well on both desktop and mobile devices.
